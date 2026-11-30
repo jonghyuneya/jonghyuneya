@@ -1,6 +1,6 @@
 # Jonghyun Kim
 
-Math / Statistics · ML Theory · Probability · Optimization
+Financial Mathematics · Probability · Optimization
 
 - Interests: Statistical learning theory, high-dimensional inference, optimization, probabilistic ML
 - Website: https://jonghyuneya.github.io
